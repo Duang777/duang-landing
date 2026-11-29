@@ -1,5 +1,12 @@
 [
   {
+    "title": "把工作交给 Agent，但不把判断交出去：读 Addy Osmani《Critical thinking when agents do the work》",
+    "href": "https://duangblog.pages.dev/posts/critical-thinking-agents/",
+    "date": "2026-11-29",
+    "description": "模型越可靠，人越容易从卸载滑向投降。Addy Osmani 把批判性思维拆成假设、验证、审阅、输入和问责五个环节。我认为，这五个环节都需要被写进工作流，而不能指望自觉。",
+    "bilingual": false
+  },
+  {
     "title": "接管协议，还是旁听终端：T3 Code 与 Orca 的技术实现解析",
     "href": "https://duangblog.pages.dev/posts/t3code-vs-orca/",
     "date": "2026-11-26",
