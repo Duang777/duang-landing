@@ -1,5 +1,12 @@
 [
   {
+    "title": "提示词会被遗忘，结构不会：从 poteto 的六条提示词心得读 pstack",
+    "href": "https://duangblog.pages.dev/posts/pstack-prompts-to-structure/",
+    "date": "2026-11-30",
+    "description": "一条在中文推特上流传的帖子整理了 poteto 关于提示词的六条心得。对照 pstack 的源码可以发现，这六条几乎都已经被她存成了 skill、写进了流程，或者推到了 lint 和类型里。本文按这条线索梳理一条提示词的三种寿命，以及我自己的判断。",
+    "bilingual": false
+  },
+  {
     "title": "把工作交给 Agent，但不把判断交出去：读 Addy Osmani《Critical thinking when agents do the work》",
     "href": "https://duangblog.pages.dev/posts/critical-thinking-agents/",
     "date": "2026-11-29",
@@ -25,20 +32,6 @@
     "href": "https://duangblog.pages.dev/posts/building-always-on-agents/",
     "date": "2026-11-14",
     "description": "常驻 Agent 大部分时间在休眠。Anthropic 把连续性放在收件箱、定时器、记忆、权限和发件箱上。",
-    "bilingual": false
-  },
-  {
-    "title": "Code Mode 深度解读：Agent 的工具目录正在坍缩成一个 exec()",
-    "href": "https://duangblog.pages.dev/posts/code-mode-one-exec/",
-    "date": "2026-11-03",
-    "description": "Philipp Schmid 判断，构建一个能力强的 Agent，正在从设计一堆工具，收成一个 exec(code)。模型在沙箱里写脚本，把一串动作一次走完。",
-    "bilingual": false
-  },
-  {
-    "title": "Super-agent 设计探索：DeepSeek Harness 想让你忘记 Session 的存在",
-    "href": "https://duangblog.pages.dev/posts/deepseek-super-agent/",
-    "date": "2026-10-31",
-    "description": "DeepSeek Harness 那篇长文判断，现有 Agent 的上限已经被人的注意力卡住。一个人通常只能同时跟进 3 到 5 个活跃 Session。",
     "bilingual": false
   },
   {
